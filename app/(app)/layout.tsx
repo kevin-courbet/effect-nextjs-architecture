@@ -10,6 +10,10 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         <Link href="/projects" className="text-sm font-medium text-blue-600 hover:text-blue-800">
           Projects
         </Link>
+        <div className="flex-1" />
+        <Link href="/logout" className="text-sm text-gray-500 hover:text-gray-700">
+          Sign out
+        </Link>
       </nav>
       {children}
     </div>
