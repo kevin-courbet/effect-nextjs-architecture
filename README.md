@@ -177,8 +177,8 @@ Each feature route contains everything needed:
 ## Getting Started
 
 ```bash
-pnpm install
-pnpm dev
+bun install
+bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) — you'll see a todo app with two pages (Todos and Projects).
